@@ -106,3 +106,12 @@ The report includes:
 - A histogram of diabetes prevalence.
 - A Wilcoxon rank-sum test comparing counties with lower and higher obesity prevalence.
 - Interpretation of findings and conclusions.
+
+
+## D3.js Data Visualization
+
+This interactive web visualization compares obesity and diagnosed diabetes prevalence across the first 10 Georgia counties alphabetically using data from the CDC PLACES dataset.
+
+The grouped bar chart uses green rectangles to represent obesity prevalence and orange rectangles to represent diabetes prevalence.
+
+[View D3.js Visualization](d3_visualization/)
